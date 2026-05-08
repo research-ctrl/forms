@@ -1,0 +1,12 @@
+export type Role = "system" | "user" | "assistant";
+
+export interface Message {
+  role: Role;
+  content: string;
+}
+
+export interface ChatResponse {
+  content: string;
+  provider: string;
+  model: string;
+}
